@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://structural-eng-ivan-arratia.netlify.app/sitemap.xml
